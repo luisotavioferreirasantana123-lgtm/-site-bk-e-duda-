@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Um espaço especial inspirado na música do BK e na Duda.">
+  <title>Entre versos — BK' & Duda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio">ENTRE <span>VERSOS</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#shows">Shows</a>
+      <a href="#albuns">Álbuns</a>
+      <a href="#duda">Duda</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">UM UNIVERSO EM CANÇÕES</p>
+        <h1>Algumas coisas<br><em>não precisam</em><br>ser explicadas.</h1>
+        <p class="hero-copy">Tem sentimentos que encontram nas músicas as palavras que faltam.</p>
+        <a class="text-link" href="#shows">DESCOBRIR <span>↘</span></a>
+      </div>
+      <div class="hero-index">BK' — MÚSICA, MEMÓRIA & SENTIMENTO</div>
+    </section>
+
+    <section class="section show-section" id="shows">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">AO VIVO</p>
+          <h2>A energia de um show.</h2>
+        </div>
+        <p class="section-note">Momentos no palco, luzes na multidão e música que fica.</p>
+      </div>
+
+      <div class="carousel" aria-label="Fotos de BK em shows">
+        <div class="slides">
+          <figure class="slide active">
+            <img src="assets/show-1.jpg" alt="BK de costas no palco diante do público">
+            <figcaption>01 / A conexão</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="assets/show-2.jpg" alt="BK diante de uma grande multidão em um show">
+            <figcaption>02 / A multidão</figcaption>
+          </figure>
+          <figure class="slide">
+            <img src="assets/show-3.jpg" alt="BK no palco segurando o microfone">
+            <figcaption>03 / O momento</figcaption>
+          </figure>
+        </div>
+        <button class="carousel-arrow prev" type="button" aria-label="Foto anterior">←</button>
+        <button class="carousel-arrow next" type="button" aria-label="Próxima foto">→</button>
+        <div class="carousel-footer">
+          <div class="dots" aria-label="Escolher foto">
+            <button class="dot active" aria-label="Ir para foto 1"></button>
+            <button class="dot" aria-label="Ir para foto 2"></button>
+            <button class="dot" aria-label="Ir para foto 3"></button>
+          </div>
+          <span class="counter"><b id="current-slide">01</b> / 03</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section albums-section" id="albuns">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">DISCOGRAFIA</p>
+          <h2>Álbuns que contam histórias.</h2>
+        </div>
+        <p class="section-note">Uma seleção de projetos do BK'.</p>
+      </div>
+      <div class="album-grid">
+        <a class="album-card" href="https://open.spotify.com/search/Castelos%20%26%20Ru%C3%ADnas%20BK" target="_blank" rel="noreferrer">
+          <img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/a5/92/5ca592ca-ed9b-441a-a9d7-3a8930a8dff4/689407286431.jpg/1000x1000bb.jpg" alt="Capa de Castelos & Ruínas">
+          <span class="album-year">2016</span><h3>Castelos & Ruínas</h3><p>BK'</p>
+        </a>
+        <a class="album-card" href="https://open.spotify.com/search/Gigantes%20BK" target="_blank" rel="noreferrer">
+          <img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/f2/1b/faf21b71-b6d7-42db-cb3f-efce327b6bbd/8445162557290.jpg/1000x1000bb.jpg" alt="Capa de Gigantes">
+          <span class="album-year">2018</span><h3>Gigantes</h3><p>BK'</p>
+        </a>
+        <a class="album-card" href="https://open.spotify.com/search/O%20L%C3%ADder%20em%20Movimento%20BK" target="_blank" rel="noreferrer">
+          <img src="https://i1.sndcdn.com/artworks-R8CJGlZdNWRpzgDP-gZTdHg-t1080x1080.jpg" alt="Capa de O Líder em Movimento">
+          <span class="album-year">2020</span><h3>O Líder em Movimento</h3><p>BK'</p>
+        </a>
+        <a class="album-card" href="https://open.spotify.com/search/ICARUS%20BK" target="_blank" rel="noreferrer">
+          <img src="https://resources.tidal.com/images/9c2fd01c/df63/427f/b970/8080de1d610d/1280x1280.jpg" alt="Capa de ICARUS">
+          <span class="album-year">2022</span><h3>ICARUS</h3><p>BK', Gigantes & JXNV$</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="dedication" id="duda">
+      <div class="dedication-image">
+        <img src="assets/duda.jpg" alt="Foto da Duda">
+        <span class="image-label">UM DETALHE ESPECIAL</span>
+      </div>
+      <div class="dedication-copy">
+        <p class="eyebrow">PARA DUDA</p>
+        <h2>Tem gente que<br>vira <em>música</em>.</h2>
+        <p class="dedication-text">E tem música que faz a gente lembrar de alguém, mesmo sem precisar dizer muita coisa.</p>
+        <div class="song-list">
+          <a class="song" href="https://open.spotify.com/search/Planos%20BK%20Luccas%20Carlos" target="_blank" rel="noreferrer">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/98/4c/13984c56-f8fc-318e-9bc4-65b925b4783b/8447053281338.jpg/500x500bb.jpg" alt="Capa da música Planos">
+            <span><small>FAIXA 01</small><strong>Planos</strong><small>BK' feat. Luccas Carlos</small></span>
+            <b class="play">↗</b>
+          </a>
+          <a class="song" href="https://open.spotify.com/search/Amores%20V%C3%ADcios%20e%20Obsess%C3%B5es%20BK" target="_blank" rel="noreferrer">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/a5/92/5ca592ca-ed9b-441a-a9d7-3a8930a8dff4/689407286431.jpg/500x500bb.jpg" alt="Capa do álbum Castelos & Ruínas, que inclui Amores, Vícios e Obsessões">
+            <span><small>FAIXA 02</small><strong>Amores, Vícios e Obsessões</strong><small>BK'</small></span>
+            <b class="play">↗</b>
+          </a>
+        </div>
+        <p class="tiny-note">Toque em uma música para procurar e ouvir no Spotify.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>ENTRE VERSOS</span>
+    <p>Feito com carinho, em cada detalhe.</p>
+    <a href="#inicio">VOLTAR AO TOPO ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
